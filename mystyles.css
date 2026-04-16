@@ -1,0 +1,20 @@
+@charset "utf-8";
+.p-5.mb-4.bg-light.rounded-3 {
+    background-size: 100% 100%;
+	background-repeat: no-repeat;
+	
+}
+.p-5.mb-4.bg-light.rounded-3 .container-fluid.py-5 .display-5.fw-bold {
+}
+.p-5.mb-4.bg-light.rounded-3 .container-fluid.py-5 .display-5.fw-bold {
+    font-family: unbounded;
+    color: #ffffff;
+}
+.container footer {
+    text-align: center;
+}
+
+.p-5.mb-4.bg-light.rounded-3 .container-fluid.py-5 .col-md-8.fs-4 {
+    font-family: unbounded;
+    color: #ffffff;
+}
